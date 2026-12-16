@@ -1,0 +1,26 @@
+{
+  "name": "Reis-Mawile VPM Repository",
+  "id": "jp.reis-mawile.vpm",
+  "url": "https://reis-mawile.github.io/vpm-repos/index.json",
+  "author": "Reis-Mawile",
+  "packages": {
+    "jp.reis-mawile.animation-clip-editor": {
+      "versions": {
+        "0.1.0": {
+          "name": "jp.reis-mawile.animation-clip-editor",
+          "displayName": "Animation Clip Editor",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "license": "MIT",
+          "url": "https://github.com/Reis-Mawile/animation-clip-editor/releases/download/0.1.0/jp.reis-mawile.animation-clip-editor-0.1.0.zip",
+          "description": "Animation Clip の生成・パラメータ編集・Missing の検索と修正を行うエディタ拡張。",
+          "author": {
+            "name": "Reis-Mawile",
+            "url": "https://github.com/Reis-Mawile"
+          },
+          "vpmDependencies": {}
+        }
+      }
+    }
+  }
+}
